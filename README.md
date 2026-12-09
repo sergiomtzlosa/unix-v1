@@ -27,6 +27,10 @@ insights gained through this process.
 ## Build Instructions
 Unless otherwise noted, file and directory names refer to this repository.
 
+On macOS, a convenience wrapper is available. Run `./build-mac.sh` for help or
+`./build-mac.sh build` to build everything. See [BUILD-MACOS.md](BUILD-MACOS.md)
+for the full command reference and troubleshooting help.
+
 Simply execute `make`. Doing so initiates several processes. It compiles
 `tools/pdp11`, `tools/mkfs`, `tools/ml`, and `tools/apout/apout`. These tools
 are essential for constructing the filesystems and the kernel for 1st Edition
